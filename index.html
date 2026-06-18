@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Number System Converter</title>
+
+            <!-- Link to CSS -->
+            <link rel="stylesheet" href="index_style.css" />
+        </head>
+
+        <body>
+            <div class="container">
+
+                <div class="box">
+                    <textarea id="binaryInput" placeholder="Enter binary number"></textarea>
+                    <textarea id="hexOutput" placeholder="Hexadecimal output" readonly></textarea>
+                </div>
+
+                <div class="labels">
+                    <span>Binary</span>
+                    <span>Hexadecimal</span>
+                </div>
+
+                <button onclick="convertBinaryToHex()">Convert</button>
+
+            </div>
+
+            <script src="command.js"></script>
+            
+        </body>
+    </html>
